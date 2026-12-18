@@ -69,5 +69,3 @@ These projects were completed as part of CS 520 - Computer Architecture at SUNY 
 - Full program execution tests
 - Edge case handling verification
 - Performance analysis capabilities
-
----
