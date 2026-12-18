@@ -71,4 +71,3 @@ These projects were completed as part of CS 520 - Computer Architecture at SUNY 
 - Performance analysis capabilities
 
 ---
-*Note: The out-of-order pipeline implementation was built from scratch and the original files are not currently available. This section will be updated when the implementation details are recovered.*
